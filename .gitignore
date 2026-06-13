@@ -1,0 +1,26 @@
+# Go build binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+test_build
+
+# Env configuration
+.env
+.env.local
+.env.*.local
+
+# Frontend Node dependencies & build directories
+node_modules/
+dist/
+build/
+.eslintcache
+
+# Uploads and temporary files
+uploads/
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
